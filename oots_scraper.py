@@ -46,7 +46,7 @@ def comic_start():
         try:
             oots_comic = requests.get(url)
             oots_soup = BeautifulSoup(oots_comic.content, "html5lib")
-            imgs = oots_soup.find_all('img',{'src':re.compile('https://i.giantitp.com//comics/oots/*')})
+            imgs = oots_soup.find_all('img',{'src':re.compile('https://i.giantitp.com/comics/oots/*')})
             if imgs == []:
                 sys.stdout.write(f"Couldn't find comic number {pagenum}")
                 sys.stdout.flush()
